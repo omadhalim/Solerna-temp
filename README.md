@@ -1,6 +1,6 @@
 # Solerna — Frontend
 
-Luxury men's watch store. This repository is the **frontend**: a React single-page application that talks to the [AliWatch](https://github.com/omadhalim/AliWatch) backend.
+Luxury men's watch store. This repository is the **frontend**: a React single-page application that talks to the [Solerna](https://github.com/omadhalim/Solerna) backend.
 
 Solerna continues the architecture of my earlier project **Burak** (restaurant), rebuilt for watches.
 
