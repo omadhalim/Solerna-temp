@@ -42,7 +42,7 @@ export default function AuthenticationModal(props: AuthenticationModalProps) {
       setAuthMember(result);
       handleSignupClose();
       resetForm();
-      sweetTopSmallSuccessAlert(`Welcome to AliWatch, ${result.memberNick}!`, 1500);
+      sweetTopSmallSuccessAlert(`Welcome to Solerna, ${result.memberNick}!`, 1500);
     } catch (err) {
       console.log(err);
       sweetErrorHandling(err).then();
@@ -79,7 +79,7 @@ export default function AuthenticationModal(props: AuthenticationModalProps) {
     <div className="aw-auth-card">
       <div className="aw-auth-image" style={{ backgroundImage: "url(/img/aw/about.jpg)" }}>
         <div className="caption">
-          <span className="aw-eyebrow">AliWatch</span>
+          <span className="aw-eyebrow">Solerna</span>
           <div>Watches worth passing on.</div>
         </div>
       </div>

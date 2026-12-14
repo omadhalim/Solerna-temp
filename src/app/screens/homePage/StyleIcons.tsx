@@ -1,7 +1,7 @@
 import React from "react";
 
 /**
- * Men whose style inspires the collection. They are not AliWatch customers,
+ * Men whose style inspires the collection. They are not Solerna customers,
  * so the section shows no points. Photos: Wikimedia Commons, credited below
  * each card as their licences require.
  */

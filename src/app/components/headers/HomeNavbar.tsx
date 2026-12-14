@@ -29,7 +29,7 @@ export default function HomeNavbar(props: NavbarProps) {
             </button>
             {!authMember && (
               <button className="aw-btn light" onClick={() => setSignupOpen(true)}>
-                Join AliWatch <span className="aw-arrow">+</span>
+                Join Solerna <span className="aw-arrow">+</span>
               </button>
             )}
           </div>

@@ -69,7 +69,7 @@ export default function HelpPage() {
               <ul>
                 <li>Seoul, Gangnam-gu</li>
                 <li>+82 10 0000 0001</li>
-                <li>hello@aliwatch.store</li>
+                <li>hello@solernawatch.com</li>
               </ul>
             </div>
             <form onSubmit={sendHandler}>

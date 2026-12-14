@@ -29,7 +29,7 @@ export default function UserPage() {
             alt={authMember.memberNick}
           />
           <div className="nick">{authMember.memberNick}</div>
-          <div className="type">AliWatch collector</div>
+          <div className="type">Solerna collector</div>
           <div className="stats">
             <div>
               <b>{authMember.memberPoints}</b>

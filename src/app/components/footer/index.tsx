@@ -1,6 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
-import AliWatchLogo from "../brand/AliWatchLogo";
+import BrandLogo from "../brand/BrandLogo";
 import { useGlobals } from "../../hooks/useGlobal";
 
 export default function Footer() {
@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="aw-container">
         <div className="aw-footer-grid">
           <div>
-            <AliWatchLogo />
+            <BrandLogo />
             <p className="about">
               Authentic luxury watches for men. Inspected by our watchmaker,
               delivered insured — free on every order over $10,000.
@@ -44,13 +44,13 @@ export default function Footer() {
             <h4>Find us</h4>
             <span>Seoul, Gangnam-gu</span>
             <span>+82 10 0000 0001</span>
-            <span>hello@aliwatch.store</span>
+            <span>hello@solernawatch.com</span>
             <span>Mon – Sat, 10:00 – 20:00</span>
           </div>
         </div>
 
         <div className="aw-footer-bottom">
-          <span>© {year} AliWatch. All rights reserved.</span>
+          <span>© {year} Solerna. All rights reserved.</span>
           <span>Watch photos: Unsplash</span>
         </div>
       </div>

@@ -14,7 +14,7 @@ const PAGE_TITLES: { prefix: string; title: string }[] = [
 export default function OtherNavbar(props: NavbarProps) {
   const { pathname } = useLocation();
   const title =
-    PAGE_TITLES.find((page) => pathname.startsWith(page.prefix))?.title ?? "AliWatch";
+    PAGE_TITLES.find((page) => pathname.startsWith(page.prefix))?.title ?? "Solerna";
 
   return (
     <header className="other-navbar">

@@ -22,7 +22,7 @@ export default function NewArrivals({ onAdd }: NewArrivalsProps) {
       <div className="aw-container">
         <div className="aw-section-head">
           <h2 className="aw-title">New Arrivals</h2>
-          <p className="aw-lead">Fresh in the AliWatch case this week.</p>
+          <p className="aw-lead">Fresh in the Solerna case this week.</p>
         </div>
 
         {newWatches.length ? (

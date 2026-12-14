@@ -5,7 +5,7 @@ import Menu from "@mui/material/Menu";
 import MenuItem from "@mui/material/MenuItem";
 import Logout from "@mui/icons-material/Logout";
 import PersonOutline from "@mui/icons-material/PersonOutline";
-import AliWatchLogo from "../brand/AliWatchLogo";
+import BrandLogo from "../brand/BrandLogo";
 import Basket from "./Basket";
 import { CartItem } from "../../../lib/types/search";
 import { useGlobals } from "../../hooks/useGlobal";
@@ -45,7 +45,7 @@ export default function TopBar(props: NavbarProps) {
   return (
     <div className="aw-topbar">
       <NavLink to="/">
-        <AliWatchLogo />
+        <BrandLogo />
       </NavLink>
 
       <nav className="aw-links">

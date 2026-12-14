@@ -22,7 +22,7 @@ export const faq = [
   {
     question: "Do you service watches after purchase?",
     answer:
-      "Yes. AliWatch customers get a free check-up in the first year and discounted servicing by our partner workshop afterwards.",
+      "Yes. Solerna customers get a free check-up in the first year and discounted servicing by our partner workshop afterwards.",
   },
   {
     question: "What do I earn with every order?",

@@ -20,7 +20,7 @@ export default function AboutUs() {
         <div className="aw-about-top">
           <h2 className="aw-title">About Us</h2>
           <p>
-            AliWatch is a store for men who see a watch as more than an
+            Solerna is a store for men who see a watch as more than an
             accessory. We bring together trusted houses — from Rolex and Patek
             Philippe to Tudor and Seiko — check every piece by hand, and help you
             choose the one that will stay with you for decades.

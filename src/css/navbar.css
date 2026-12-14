@@ -11,40 +11,31 @@
 .aw-logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   color: var(--aw-white);
   font-size: 20px;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.18em;
+  line-height: 1;
 }
 
-.aw-logo .mark {
+.aw-logo .dial {
   position: relative;
-  width: 22px;
-  height: 22px;
-  border: 2px solid var(--aw-accent);
+  width: 0.78em;
+  height: 0.78em;
+  margin-right: 0.18em;
+  border: 0.1em solid currentColor;
   border-radius: 50%;
 }
 
-.aw-logo .mark::before,
-.aw-logo .mark::after {
+.aw-logo .dial::after {
   content: "";
   position: absolute;
-  left: 50%;
-  bottom: 50%;
-  width: 2px;
+  inset: 0;
+  width: 0.2em;
+  height: 0.2em;
+  margin: auto;
+  border-radius: 50%;
   background: var(--aw-accent);
-  transform-origin: bottom center;
-}
-
-.aw-logo .mark::before {
-  height: 7px;
-  transform: translateX(-50%);
-}
-
-.aw-logo .mark::after {
-  height: 5px;
-  transform: translateX(-50%) rotate(110deg);
 }
 
 .aw-logo.dark {
